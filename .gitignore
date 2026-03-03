@@ -1,0 +1,17 @@
+# Exclude environment
+analysis/venv/
+__pycache__/
+*.pyc
+
+# Exclude large datasets (screenshots and public faces)
+utah faces/
+public_faces/
+*.jpg
+*.png
+
+# Except for the results charts
+!analysis/results/charts/*.png
+
+# Data files
+analysis/results/*.json
+analysis/results/*.csv
